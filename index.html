@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Agendar Sesión 1 a 1 — Bruno Escobedo · MASINNOVACIONES</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+            mono: ['DM Mono', 'monospace'],
+          },
+          colors: {
+            canvas: '#FAFAFA',
+            carbon: '#0A0A0A',
+            emeraldBrand: '#16A34A',
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    body {
+      background-color: #FAFAFA;
+      color: #0A0A0A;
+      font-family: 'Inter', system-ui, sans-serif;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+
+    /* Textura de cuadrícula editorial */
+    .bg-grid-light {
+      background-image: 
+        linear-gradient(to right, rgba(10, 10, 10, 0.04) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(10, 10, 10, 0.04) 1px, transparent 1px);
+      background-size: 36px 36px;
+    }
+
+    .bg-grid-hero {
+      background-image: 
+        linear-gradient(to right, rgba(255, 255, 255, 0.1) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(255, 255, 255, 0.1) 1px, transparent 1px);
+      background-size: 36px 36px;
+    }
+
+    /* Degradado atmosférico azul cielo y salvia */
+    .atmospheric-banner {
+      background:
+        radial-gradient(circle at 18% 22%, rgba(125, 168, 198, 0.9) 0%, transparent 52%),
+        radial-gradient(circle at 84% 18%, rgba(164, 187, 206, 0.85) 0%, transparent 48%),
+        radial-gradient(circle at 50% 96%, rgba(107, 114, 78, 0.9) 0%, transparent 62%),
+        linear-gradient(180deg, #5F809B 0%, #7F96A8 48%, #5B6447 100%);
+    }
+  </style>
+</head>
+<body class="bg-canvas text-carbon selection:bg-emerald-600 selection:text-white bg-grid-light">
+
+  <!-- BARRA SUPERIOR ALINEADA -->
+  <header class="fixed top-3 sm:top-4 inset-x-0 z-40 px-3 sm:px-4">
+    <div class="max-w-5xl mx-auto flex items-center justify-between gap-2 bg-white/90 backdrop-blur-md border border-neutral-200/90 rounded-full px-4 sm:px-6 py-2.5 shadow-sm">
+      <div class="flex items-center gap-2 min-w-0">
+        <span class="w-2 h-2 rounded-full bg-emeraldBrand shrink-0"></span>
+        <span class="font-mono text-xs sm:text-sm font-medium tracking-tight text-carbon uppercase truncate">
+          MASINNOVACIONES
+        </span>
+        <span class="hidden sm:inline-block font-mono text-[11px] text-neutral-500 bg-neutral-100 border border-neutral-200 px-2.5 py-0.5 rounded-full">
+          CONSULTORÍA 1 A 1
+        </span>
+      </div>
+
+      <div class="shrink-0 inline-flex items-center gap-1.5 bg-emerald-50 border border-emerald-200 text-emeraldBrand font-mono text-[11px] sm:text-xs font-medium px-3 sm:px-4 py-1.5 rounded-full">
+        <span class="w-1.5 h-1.5 rounded-full bg-emeraldBrand"></span>
+        <span>Paso 2 de 2 · Agendar sesión</span>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO DE CONFIRMACIÓN POST-PAGO -->
+  <section class="pt-20 sm:pt-24 px-3 sm:px-4">
+    <div class="max-w-5xl mx-auto rounded-3xl atmospheric-banner relative overflow-hidden shadow-sm border border-neutral-200/60">
+      <div class="bg-grid-hero px-5 sm:px-10 md:px-14 py-12 sm:py-16 relative text-center">
+        
+        <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/15 backdrop-blur-md border border-white/30 text-white font-mono text-xs tracking-wide mb-5">
+          <span class="w-2 h-2 rounded-full bg-emerald-400"></span>
+          <span>Pago confirmado · Acceso desbloqueado</span>
+        </div>
+
+        <h1 class="max-w-2xl mx-auto text-2xl sm:text-4xl md:text-[42px] font-semibold tracking-tight text-white leading-[1.16]">
+          Tu lugar ya está reservado, elige ahora el horario de tu sesión
+        </h1>
+
+        <p class="max-w-2xl mx-auto mt-4 text-[15px] sm:text-base text-white/95 font-normal leading-relaxed">
+          Selecciona el día y la hora que mejor te funcionen en el calendario de abajo y completa las preguntas previas para aprovechar al máximo nuestros 45 minutos
+        </p>
+
+        <div class="max-w-xl mx-auto mt-5 px-4 py-2.5 rounded-2xl bg-carbon/45 backdrop-blur-md border border-white/15 text-xs sm:text-[13px] text-white/95 leading-relaxed">
+          Si adquiriste el paquete de 3 sesiones agenda aquí tu primera llamada y al cierre coordinamos las siguientes dos
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTENEDOR PRINCIPAL DEL CALENDARIO DE CAL.COM -->
+  <main class="py-8 sm:py-12 px-3 sm:px-4">
+    <div class="max-w-5xl mx-auto">
+      
+      <div class="bg-white rounded-3xl border border-neutral-200 shadow-sm overflow-hidden">
+        <!-- Barra superior de metadatos de la sesión -->
+        <div class="px-5 sm:px-8 py-4 bg-canvas border-b border-neutral-200/80 flex flex-wrap items-center justify-between gap-2 text-xs sm:text-sm">
+          <div class="flex items-center gap-2 font-medium text-carbon">
+            <span class="w-2 h-2 rounded-full bg-emeraldBrand"></span>
+            <span>Sesión Estratégica 1 a 1</span>
+          </div>
+          <div class="font-mono text-xs text-neutral-500">
+            45 minutos · Videollamada privada
+          </div>
+        </div>
+
+        <!-- Cal inline embed code begins -->
+        <div class="p-2 sm:p-4">
+          <div style="width:100%;min-height:660px;overflow:scroll" id="my-cal-inline-auditoria-estrategia-completa-1-a-1-45-min"></div>
+          <script type="text/javascript">
+            (function (C, A, L) { let p = function (a, ar) { a.q.push(ar); }; let d = C.document; C.Cal = C.Cal || function () { let cal = C.Cal; let ar = arguments; if (!cal.loaded) { cal.ns = {}; cal.q = cal.q || []; d.head.appendChild(d.createElement("script")).src = A; cal.loaded = true; } if (ar[0] === L) { const api = function () { p(api, arguments); }; const namespace = ar[1]; api.q = api.q || []; if(typeof namespace === "string"){cal.ns[namespace] = cal.ns[namespace] || api;p(cal.ns[namespace], ar);p(cal, ["initNamespace", namespace]);} else p(cal, ar); return;} p(cal, ar); }; })(window, "https://app.cal.com/embed/embed.js", "init");
+            Cal("init", "auditoria-estrategia-completa-1-a-1-45-min", {origin:"https://app.cal.com"});
+            Cal.config = Cal.config || {};
+            Cal.config.forwardQueryParams = true;
+
+            Cal.ns["auditoria-estrategia-completa-1-a-1-45-min"]("inline", {
+              elementOrSelector:"#my-cal-inline-auditoria-estrategia-completa-1-a-1-45-min",
+              config: {"layout":"month_view","useSlotsViewOnSmallScreen":"true"},
+              calLink: "bruno-escobedo-r2pppy/auditoria-estrategia-completa-1-a-1-45-min",
+            });
+
+            Cal.ns["auditoria-estrategia-completa-1-a-1-45-min"]("ui", {"hideEventTypeDetails":false,"layout":"month_view"});
+          </script>
+        </div>
+        <!-- Cal inline embed code ends -->
+
+        <!-- Enlace directo de respaldo -->
+        <div class="px-5 py-3.5 bg-canvas border-t border-neutral-200/80 text-center">
+          <a
+            href="https://cal.com/bruno-escobedo-r2pppy/auditoria-estrategia-completa-1-a-1-45-min"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="font-mono text-xs text-neutral-600 hover:text-carbon underline underline-offset-4 transition"
+          >
+            Si el calendario tarda en cargar abre la agenda directamente aquí
+          </a>
+        </div>
+      </div>
+
+      <!-- CHECKLIST COMPACTO DE 3 PASOS -->
+      <div class="mt-8 sm:mt-10 grid grid-cols-1 md:grid-cols-3 gap-4 sm:gap-5">
+        
+        <div class="bg-white rounded-2xl border border-neutral-200 p-5 sm:p-6 shadow-xs">
+          <span class="font-mono text-xs font-medium text-emeraldBrand">01</span>
+          <h2 class="mt-2 text-[15px] font-semibold text-carbon">
+            Elige fecha y hora en tu zona horaria
+          </h2>
+          <p class="mt-1.5 text-sm text-neutral-600 leading-relaxed">
+            El calendario detecta tu país automáticamente para mostrarte los horarios disponibles
+          </p>
+        </div>
+
+        <div class="bg-white rounded-2xl border border-neutral-200 p-5 sm:p-6 shadow-xs">
+          <span class="font-mono text-xs font-medium text-emeraldBrand">02</span>
+          <h2 class="mt-2 text-[15px] font-semibold text-carbon">
+            Responde las 3 preguntas previas con tu perfil y objetivo
+          </h2>
+          <p class="mt-1.5 text-sm text-neutral-600 leading-relaxed">
+            Así reviso tu cuenta o proyecto antes de vernos y entramos directo a soluciones
+          </p>
+        </div>
+
+        <div class="bg-white rounded-2xl border border-neutral-200 p-5 sm:p-6 shadow-xs">
+          <span class="font-mono text-xs font-medium text-emeraldBrand">03</span>
+          <h2 class="mt-2 text-[15px] font-semibold text-carbon">
+            Revisa tu correo con el enlace de acceso a la videollamada
+          </h2>
+          <p class="mt-1.5 text-sm text-neutral-600 leading-relaxed">
+            Recibirás la confirmación inmediata y el recordatorio antes de iniciar nuestra sesión
+          </p>
+        </div>
+
+      </div>
+
+      <!-- TARJETA DE SOPORTE DIRECTO POR WHATSAPP -->
+      <!-- IMPORTANTE: Reemplaza el número 5214440000000 por tu número real de WhatsApp con código de país (sin signos + ni espacios) -->
+      <div class="mt-8 sm:mt-10 bg-carbon text-white rounded-3xl p-6 sm:p-8 border border-neutral-800 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-5 shadow-sm">
+        <div class="max-w-xl">
+          <span class="font-mono text-xs uppercase tracking-wider text-emerald-400">Soporte directo</span>
+          <h2 class="mt-1.5 text-lg sm:text-xl font-semibold text-white">
+            ¿Tienes alguna duda antes o después de agendar?
+          </h2>
+          <p class="mt-1.5 text-sm sm:text-[15px] text-neutral-300 leading-relaxed">
+            Si tuviste algún detalle con tu pago en Whop o necesitas ayuda para elegir horario escríbeme directo y lo resolvemos rápido
+          </p>
+        </div>
+
+        <a
+          href="https://wa.me/5214440000000?text=Hola%20Bruno%2C%20acabo%20de%20reservar%20mi%20consultor%C3%ADa%201%20a%201%20y%20tengo%20una%20duda"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="w-full sm:w-auto shrink-0 inline-flex items-center justify-center gap-2.5 bg-emeraldBrand hover:bg-emerald-500 text-white font-medium text-[15px] px-6 py-3.5 rounded-xl transition shadow-xs"
+        >
+          <svg class="w-5 h-5 fill-current shrink-0" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.15 1.6 5.96L0 24l6.33-1.66a11.87 11.87 0 0 0 5.73 1.46h.01c6.56 0 11.9-5.34 11.9-11.9 0-3.18-1.24-6.17-3.45-8.42ZM12.07 21.8h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.76.99 1-3.66-.24-.38a9.85 9.85 0 0 1-1.51-5.26c0-5.45 4.44-9.89 9.9-9.89 2.64 0 5.13 1.03 7 2.9a9.83 9.83 0 0 1 2.9 7c0 5.46-4.44 9.89-9.89 9.89Zm5.43-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.39-1.47-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.07c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.08 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35Z"/>
+          </svg>
+          <span>Escribir por WhatsApp</span>
+        </a>
+      </div>
+
+    </div>
+  </main>
+
+  <!-- FOOTER MINIMALISTA -->
+  <footer class="mt-8 py-8 px-4 border-t border-neutral-200/80 bg-white">
+    <div class="max-w-5xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-neutral-500 text-center sm:text-left font-mono">
+      <div>MASINNOVACIONES · Bruno Escobedo · Todos los derechos reservados</div>
+      <a href="https://instagram.com/masinnovaciones" target="_blank" rel="noopener noreferrer" class="hover:text-carbon transition">
+        @masinnovaciones
+      </a>
+    </div>
+  </footer>
+
+  <!-- BOTÓN FLOTANTE DE WHATSAPP -->
+  <!-- IMPORTANTE: Actualiza también aquí el número 5214440000000 por tu WhatsApp real -->
+  <a
+    href="https://wa.me/5214440000000?text=Hola%20Bruno%2C%20acabo%20de%20reservar%20mi%20consultor%C3%ADa%201%20a%201%20y%20tengo%20una%20duda"
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Escribir por WhatsApp"
+    class="fixed bottom-5 right-5 z-50 inline-flex items-center gap-2 bg-emeraldBrand hover:bg-emerald-500 text-white font-medium text-sm px-4 py-3 rounded-full shadow-lg border border-emerald-400/40 transition"
+  >
+    <svg class="w-5 h-5 fill-current shrink-0" viewBox="0 0 24 24" aria-hidden="true">
+      <path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.15 1.6 5.96L0 24l6.33-1.66a11.87 11.87 0 0 0 5.73 1.46h.01c6.56 0 11.9-5.34 11.9-11.9 0-3.18-1.24-6.17-3.45-8.42ZM12.07 21.8h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.76.99 1-3.66-.24-.38a9.85 9.85 0 0 1-1.51-5.26c0-5.45 4.44-9.89 9.9-9.89 2.64 0 5.13 1.03 7 2.9a9.83 9.83 0 0 1 2.9 7c0 5.46-4.44 9.89-9.89 9.89Zm5.43-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.39-1.47-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.07c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.08 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35Z"/>
+    </svg>
+    <span class="hidden sm:inline">Dudas por WhatsApp</span>
+  </a>
+
+</body>
+</html>
